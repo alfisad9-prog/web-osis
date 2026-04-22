@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Website OSIS</title>
+
+<style>
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial;
+    background: #36b5eb;
+    color: white;
+}
+
+/* NAVBAR */
+nav {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background: #1d333a;
+    padding: 15px;
+    z-index: 10;
+}
+
+nav a {
+    color: white;
+    margin: 10px;
+    text-decoration: none;
+}
+
+/* HOME */
+.home {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+}
+
+/* TEXT EFFECT */
+.glow-box {
+    text-align: center;
+    padding: 15px 25px;
+    background: rgb(45, 77, 79);
+    box-shadow: 0 0 20px rgb(255, 255, 255), 0 0 40px rgb(44, 72, 72);
+    border-radius: 15px;
+}
+
+.glow-box p {
+    margin-top: 10px;
+    background: rgba(255,255,255,0.05);
+    padding: 8px;
+    border-radius: 10px;
+}
+
+/* FOTO NGINTIP */
+.peek {
+    position: absolute;
+    left: -120px;
+    bottom: 0;
+}
+
+.peek img {
+    height: 85vh;
+    border-radius: 20px;
+    transform: rotate(10deg);
+}
+
+/* SECTION */
+section {
+    padding: 70px 20px;
+    text-align: center;
+}
+
+/* ANGGOTA */
+.grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 20px;
+}
+
+.card {
+    width: 140px;
+}
+
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+/* DIVISI */
+
+.divisi-box img {
+    grid: 25px;
+    width: 100%;
+    height: 140px;
+    background: #1f3f64;
+    padding: 15px;
+    border-radius: 10px;
+    
+} 
+
+
+/* GALERI */
+.galeri {
+    background: #111;
+}
+
+.galeri-item {
+    background: #222;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.galeri-item img {
+    width: 300px;
+    height: 170px; /* 16:9 */
+    object-fit: cover;
+    border-radius: 8px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav>
+    <a href="#home">Home</a>
+    <a href="#inti">Inti</a>
+    <a href="#divisi">Divisi</a>
+    <a href="#galeri">Galeri</a>
+</nav>
+
+<!-- HOME -->
+<section id="home" class="home">
+
+    <!-- FOTO NGINTIP -->
+    <div class="peek">
+        <img src="ketos.jpeg">
+    </div>
+
+    <!-- TEXT -->
+    <div class="glow-box">
+        <h1>OSIS SMPIT Mutiara Hati</h1>
+        <p>Aktif, Kreatif, dan Berprestasi</p>
+    </div>
+
+</section>
+
+<!-- ANGGOTA INTI -->
+<section id="inti">
+    <h2>Pengurus Inti OSIS</h2>
+
+    <div class="grid">
+        <div class="card"><img src="ketos.jpeg"><p>Ketua</p></div>
+        <div class="card"><img src="waketos.jpeg"><p>Wakil</p></div>
+        <div class="card"><img src="sekretaris.jpeg"><p>Sekretaris</p></div>
+        <div class="card"><img src="bendahara.jpeg"><p>Bendahara</p></div>
+        <div class="card"><img src="koor 1.jpeg"><p>Koor 1</p></div>
+        <div class="card"><img src="koor 2.jpeg"><p>Koor 2</p></div>
+    </div>
+</section>
+
+<!-- DIVISI -->
+<section id="divisi">
+    <h2>Divisi OSIS</h2>
+
+    <div class="grid">
+
+        <div class="divisi-box">
+            <img src="kewirausahaan.jpeg">
+            <p>Divisi 1</p>
+        </div>
+
+        <div class="divisi-box">
+            <img src="kegamaan.jpeg">
+            <p>Divisi 2</p>
+        </div>
+
+        <div class="divisi-box">
+            <img src="komunikasi.jpeg">
+            <p>Divisi 3</p>
+        </div>
+
+        <div class="divisi-box">
+            <img src="humas.jpeg">
+            <p>Divisi 4</p>
+        </div>
+
+        <div class="divisi-box">
+            <img src="budi pekerti.jpeg">
+            <p>Divisi 5</p>
+        </div>
+
+        <div class="divisi-box">
+            <img src="sastra budaya.jpeg">
+            <p>Divisi 6</p>
+        </div>
+
+        <div class="divisi-box">
+            <img src="sosial.jpeg">
+            <p>Divisi 7</p>
+        </div>
+
+        <div class="divisi-box">
+            <img src="olahraga.jpeg">
+            <p>Divisi 8</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- GALERI -->
+<section id="galeri" class="galeri">
+    <h2>Galeri OSIS</h2>
+
+    <div class="grid">
+        <div class="galeri-item"><img src="kegiatan osis 1.jpeg"></div>
+        <div class="galeri-item"><img src="kegiatan osis 2.jpeg"></div>
+        <div class="galeri-item"><img src="kegiatan osis 3.jpeg"></div>
+        <div class="galeri-item"><img src="kegiatan osis 4.jpeg"></div>
+        <div class="galeri-item"><img src="kegiatan osis 5.jpeg"></div>
+        <div class="galeri-item"><img src="kegiatan osis 6.jpeg"></div>
+    </div>
+</section>
+
+</body>
+</html>
